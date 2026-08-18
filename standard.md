@@ -5,7 +5,9 @@ means and what good looks like, so a grade lands on something real instead of ta
 
 ---
 
-## 1 · legibility — can a stranger name what you do in five seconds
+## 1 · legibility
+
+**Can a stranger name what you do in five seconds?**
 
 The test is not whether your work is impressive. It is whether a person who has never heard of you,
 who is scrolling at speed, can finish the sentence *"this person helps ___ do ___."*
@@ -22,7 +24,9 @@ room, the objects, the setting qualify the scroll before a word is spoken.
 
 ---
 
-## 2 · distinction — do you sound like everyone else in your category
+## 2 · distinction
+
+**Do you sound like everyone else in your category?**
 
 Two pieces can perform identically on views and be opposite outcomes. One earns a follow because
 the viewer saw something they cannot get elsewhere. The other earns nothing because it was correct,
@@ -35,12 +39,14 @@ disagree with. Something only this person could say, because of what they have a
 unarguable, and worth nothing, because agreement is not memory. If a competitor could publish the
 same caption unchanged, it is not positioning, it is filler.
 
-Views are the vanity layer. **Follows per view is the diagnostic** — it measures whether anyone
+Views are the vanity layer. **Follows per view is the diagnostic**: it measures whether anyone
 concluded you were worth returning to.
 
 ---
 
-## 3 · buyer vs peer — who is this actually written for
+## 3 · buyer vs peer
+
+**Who is this actually written for?**
 
 The most common quiet failure. Content drifts toward whoever responds most, and the people who
 respond most to an operator are usually other operators, not buyers. It feels like traction and it
@@ -56,14 +62,16 @@ The test: would the person you want to pay you understand every sentence, and se
 
 ---
 
-## 4 · decision path — does anything turn interest into a next step
+## 4 · decision path
+
+**Does anything turn interest into a next step?**
 
 Casual content buys likes. Likes are a morale metric that reads like a sales metric, which is why
 accounts can grow for two years and sell nothing.
 
 **Good** looks like: at least some pieces that end somewhere. A next step, a reason to reply, a
-thing to go get. Not every piece — a feed of asks is its own failure — but a path that exists at
-all.
+thing to go get. Not every piece needs one, because a feed of asks is its own failure. But a path has to exist
+somewhere.
 
 **Bad** looks like: everything ending in a thought. No ask anywhere, or the same generic "link in
 bio" on content that never earned one.

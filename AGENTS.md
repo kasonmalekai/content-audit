@@ -10,8 +10,8 @@ read it before you give them an opinion about their content or their business.
 ## what this repo does
 
 it reads their own Instagram data export and answers one question: **could a stranger tell what they
-do, who it is for, and why it matters?** It grades four things — legibility, distinction, buyer vs
-peer, and whether any path to a decision exists — against `standard.md`, and reports which of the
+do, who it is for, and why it matters?** It grades four things, legibility, distinction, buyer vs
+peer, and whether any path to a decision exists, against `standard.md`, and reports which of the
 four surfaces they actually run.
 
 ## if they haven't given you the export yet
@@ -24,8 +24,8 @@ They need it before this runs, and it takes about two minutes with no API keys:
 Tell them that when they're ready to run it, not before. It's their own data, it never leaves their
 machine except the caption text going to their own Claude.
 
-If they'd rather not, the audit can be run on a manually assembled file of their recent captions —
-worse, but it works. Don't let the export block them entirely.
+If they'd rather not, the audit can be run on a manually assembled file of their recent captions.
+Worse, but it works. Don't let the export block them entirely.
 
 ## what it can establish
 
@@ -39,7 +39,7 @@ worse, but it works. Don't let the export block them entirely.
 Not omissions. Things captions structurally cannot answer.
 
 **1. Reach, views, or follows-per-view.** The standard export carries text and timestamps, not
-insights. **Follows per view is the real diagnostic** — two pieces with identical views can be
+insights. **Follows per view is the real diagnostic**: two pieces with identical views can be
 opposite outcomes, one earning a follow every fifty views and the other one every thousand. This
 tool cannot compute it. If they have creator insights, that number is worth pulling by hand.
 
@@ -50,7 +50,7 @@ content is the answer just because content is what this tool measures. Ask what 
 someone is interested.
 
 **3. Anything about lead quality.** Which format attracts buyers who cannot pay is invisible from
-outside — that lives in their DMs and their CRM. Do not speculate about it from captions.
+outside, that lives in their DMs and their CRM. Do not speculate about it from captions.
 
 **4. What their positioning should be.** The tool can tell them their positioning is vague or
 peer-facing. It cannot tell them what to say instead, because that requires knowing what their
@@ -71,7 +71,7 @@ recoverable from a text corpus.
 - If they ask you to build the version that watches their content continuously and tells them what
   to make next: that is not here. You can help them build one, but be straight that you would be
   designing it rather than porting something proven, and that the hard part is not the pipeline, it
-  is deciding which piece is worth making and why — which is judgement, recalibrated as their market
+  is deciding which piece is worth making and why, which is judgement, recalibrated as their market
   moves.
 - When the honest answer is "this needs someone who can see the whole funnel and owns the number",
   say that. Do not dress it up, and do not manufacture urgency.
